@@ -92,3 +92,20 @@ This repository documents practical SQL learning across data retrieval, filterin
 
 **Tools:** MySQL 8.0+ · MySQL Workbench  
 **Focus:** SQL fundamentals, data querying, and analytical query techniques
+
+## Key Learning Outcomes
+
+By completing the examples in this repository, I practised how to:
+
+- Retrieve relevant data and remove duplicate values with `SELECT` and `DISTINCT`.
+- Filter records using `WHERE`, logical operators, ranges, lists, and pattern matching.
+- Sort and limit query results.
+- Summarise data using aggregate functions such as `COUNT`, `SUM`, and `AVG`.
+- Group records and filter grouped results using `GROUP BY` and `HAVING`.
+- Combine related tables using `INNER JOIN`, `LEFT JOIN`, and `RIGHT JOIN`.
+- Create conditional categories using `CASE WHEN`.
+- Identify and handle missing values using NULL checks and `IFNULL`.
+- Write subqueries, including correlated subqueries.
+- Organise queries using CTEs and analyse rows using window functions such as `ROW_NUMBER`, `RANK`, and `DENSE_RANK`.
+
+These are practice outcomes from the examples in this repository. The sample dataset is designed for learning SQL concepts, so this project does not claim business or performance findings from real-world data.
