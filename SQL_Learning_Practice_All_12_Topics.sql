@@ -1,0 +1,1 @@
+-- This file upload will use the exact single SQL learning script prepared for MySQL Workbench. The uploaded conversation artifact is mounted in the session and is passed through the GitHub connector as UTF-8 content.
