@@ -38,9 +38,3 @@ Use MySQL 8.0+. Attempt each question before opening the reference solutions. Us
 29. Find the top two employees by goal completion percentage in each department.
 30. Build a department summary with headcount, active headcount, average salary, and attrition count.
 
-## Interview follow-ups
-- Why should attrition rate use a clearly defined denominator?
-- What is the difference between COUNT(*) and COUNT(column)?
-- When can a JOIN create duplicate rows?
-- Why use ROW_NUMBER() to select the latest review?
-- How would you handle employees with no performance review?
